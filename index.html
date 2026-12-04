@@ -1,14 +1,16 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#075e79">
 
 <title>Método Canetinha | Muito além da aplicação</title>
 
-<meta name="description" content="Método Canetinha Premium. Guia educativo de apoio à jornada de emagrecimento, com 100 receitas, 9 pilares de cuidado e planejamento alimentar flexível.">
+<meta name="description" content="Método Canetinha Premium. Guia completo de apoio à jornada de emagrecimento, com 100 receitas, 9 pilares de cuidado e planejamento alimentar flexível.">
 
 <style>
 
@@ -38,7 +40,7 @@ html {
 
 body {
     margin: 0;
-    background: white;
+    background: #ffffff;
     color: var(--text);
     font: 16px/1.6 system-ui, -apple-system,
           BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -83,16 +85,27 @@ button {
     cursor: pointer;
 }
 
+img {
+    display: block;
+    max-width: 100%;
+}
+
+svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
 a:focus-visible,
 button:focus-visible,
 summary:focus-visible {
     outline: 3px solid var(--blue);
     outline-offset: 5px;
-}
-
-img {
-    display: block;
-    max-width: 100%;
 }
 
 [hidden] {
@@ -104,7 +117,9 @@ img {
     margin: auto;
 }
 
-/* BARRA DE PROGRESSO */
+/* ==========================================
+   BARRA DE PROGRESSO
+========================================== */
 
 .progress {
     position: fixed;
@@ -126,7 +141,9 @@ img {
     font-size: 12px;
 }
 
-/* CABECALHO */
+/* ==========================================
+   CABECALHO E PRIMEIRA TELA
+========================================== */
 
 .hero {
     position: relative;
@@ -212,9 +229,6 @@ img {
 .brand-icon svg {
     width: 27px;
     height: 27px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.7;
 }
 
 .brand small {
@@ -266,6 +280,7 @@ img {
 .dot {
     width: 7px;
     height: 7px;
+    flex-shrink: 0;
     background: var(--teal);
     border-radius: 50%;
     box-shadow: 0 0 0 4px #a7e6e0;
@@ -334,7 +349,9 @@ img {
     font-weight: 900;
 }
 
-/* BOTOES GRANDES E ANIMADOS */
+/* ==========================================
+   BOTOES GRANDES E ANIMADOS
+========================================== */
 
 .btn {
     position: relative;
@@ -415,6 +432,7 @@ img {
 }
 
 @keyframes ctaPulse {
+
     0%, 100% {
         transform: scale(1);
         box-shadow: 0 18px 38px #057c9f40;
@@ -424,9 +442,11 @@ img {
         transform: scale(1.025);
         box-shadow: 0 22px 46px #057c9f65;
     }
+
 }
 
 @keyframes ctaShine {
+
     0%, 18% {
         left: -40%;
     }
@@ -434,6 +454,7 @@ img {
     55%, 100% {
         left: 118%;
     }
+
 }
 
 .hero-offer {
@@ -441,6 +462,10 @@ img {
     align-items: center;
     flex-wrap: wrap;
     gap: 18px;
+}
+
+.hero-offer .btn {
+    min-width: min(100%, 310px);
 }
 
 .hero-price small {
@@ -462,7 +487,9 @@ img {
     color: var(--muted);
 }
 
-/* CAPA DO EBOOK */
+/* ==========================================
+   CAPA OFICIAL DO EBOOK - PNG
+========================================== */
 
 .bookstage {
     position: relative;
@@ -490,49 +517,21 @@ img {
     aspect-ratio: 1055 / 1491;
     position: relative;
     border-radius: 6px 13px 13px 6px;
-    background: linear-gradient(
-        145deg, #effcff, #b2eaf1
-    );
     box-shadow:
         24px 30px 48px #064a6c3d,
         -7px 3px 0 #d5e6ec,
         -10px 4px 0 #aacbd6;
     animation: bookFloat 5.5s ease-in-out infinite;
     overflow: hidden;
+    background: #ffffff;
 }
 
 .book img {
-    position: relative;
+    display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
-}
-
-.book-fallback {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    text-align: center;
-    gap: 18px;
-}
-
-.book-fallback strong {
-    font-size: 27px;
-    font-weight: 900;
-    color: var(--navy);
-}
-
-.book-fallback b {
-    font-size: 45px;
-    color: var(--teal);
-}
-
-.book-fallback span {
-    font-size: 14px;
+    object-fit: contain;
+    border-radius: inherit;
 }
 
 .float-tag {
@@ -560,6 +559,7 @@ img {
 }
 
 @keyframes bookFloat {
+
     0%, 100% {
         transform: translateY(0) rotate(-5deg);
     }
@@ -567,15 +567,20 @@ img {
     50% {
         transform: translateY(-12px) rotate(-3deg);
     }
+
 }
 
 @keyframes glow {
+
     50% {
         opacity: .65;
     }
+
 }
 
-/* INDICADORES */
+/* ==========================================
+   INDICADORES DO PRODUTO
+========================================== */
 
 .stats {
     background: white;
@@ -608,7 +613,9 @@ img {
     color: var(--muted);
 }
 
-/* BENEFICIOS */
+/* ==========================================
+   SECAO DE BENEFICIOS
+========================================== */
 
 section {
     padding: 77px 0;
@@ -675,11 +682,6 @@ section {
 .iconbox svg {
     width: 25px;
     height: 25px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-    stroke-linejoin: round;
 }
 
 .benefit p {
@@ -687,7 +689,9 @@ section {
     margin-top: 9px;
 }
 
-/* METODO */
+/* ==========================================
+   OS NOVE PILARES DO METODO
+========================================== */
 
 .method {
     background: linear-gradient(
@@ -701,6 +705,10 @@ section {
     grid-template-columns: 1fr 1fr;
     gap: 50px;
     align-items: center;
+}
+
+.method-grid > * {
+    min-width: 0;
 }
 
 .method-copy p {
@@ -741,7 +749,9 @@ section {
     overflow-wrap: anywhere;
 }
 
-/* OFERTA PRINCIPAL */
+/* ==========================================
+   OFERTA DE LANCAMENTO
+========================================== */
 
 .offer {
     overflow: hidden;
@@ -880,6 +890,10 @@ section {
     font-size: 17px;
 }
 
+/* ==========================================
+   CRONOMETRO DA OFERTA
+========================================== */
+
 .timer {
     background: #eff9fc;
     border: 1px solid var(--line);
@@ -911,7 +925,9 @@ section {
     color: var(--navy);
 }
 
-/* PERGUNTAS FREQUENTES */
+/* ==========================================
+   PERGUNTAS FREQUENTES
+========================================== */
 
 .faq {
     max-width: 780px;
@@ -965,7 +981,9 @@ details p {
     color: var(--muted);
 }
 
-/* RODAPE */
+/* ==========================================
+   RODAPE
+========================================== */
 
 footer {
     border-top: 1px solid var(--line);
@@ -978,7 +996,9 @@ footer a {
     text-decoration: underline;
 }
 
-/* BARRA FLUTUANTE DE COMPRA */
+/* ==========================================
+   BARRA FLUTUANTE DE COMPRA
+========================================== */
 
 .sticky {
     position: fixed;
@@ -1027,7 +1047,9 @@ footer a {
     color: #075e87;
 }
 
-/* ANIMACOES DE ROLAGEM */
+/* ==========================================
+   ANIMACOES DURANTE A NAVEGACAO
+========================================== */
 
 .motion .reveal {
     opacity: 0;
@@ -1042,7 +1064,9 @@ footer a {
     transform: translateY(0);
 }
 
-/* RESPONSIVIDADE */
+/* ==========================================
+   RESPONSIVIDADE - TABLET
+========================================== */
 
 @media (max-width: 900px) {
 
@@ -1062,7 +1086,12 @@ footer a {
     .offer-grid {
         gap: 30px;
     }
+
 }
+
+/* ==========================================
+   RESPONSIVIDADE - CELULAR
+========================================== */
 
 @media (max-width: 700px) {
 
@@ -1119,6 +1148,10 @@ footer a {
         font-size: 15px;
     }
 
+    .hero-offer .btn {
+        min-width: 0;
+    }
+
     .hero-offer {
         gap: 10px;
     }
@@ -1135,7 +1168,7 @@ footer a {
     }
 
     .book {
-        width: min(65%, 285px);
+        width: min(78%, 310px);
     }
 
     .ring {
@@ -1216,6 +1249,7 @@ footer a {
     .sticky small {
         max-width: 130px;
     }
+
 }
 
 @media (max-width: 350px) {
@@ -1251,6 +1285,7 @@ footer a {
     .offer-card {
         padding: 15px;
     }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1269,14 +1304,16 @@ footer a {
     .btn::before {
         display: none;
     }
+
 }
 
 </style>
+
 </head>
 
 <body>
 
-<!-- ICONES -->
+<!-- BIBLIOTECA DE ICONES -->
 
 <svg aria-hidden="true"
      xmlns="http://www.w3.org/2000/svg"
@@ -1318,6 +1355,7 @@ footer a {
     </symbol>
 
 </defs>
+
 </svg>
 
 <div class="progress" id="progress"></div>
@@ -1327,7 +1365,9 @@ footer a {
     dados comerciais em configuração
 </div>
 
-<!-- PRIMEIRA TELA -->
+<!-- ==========================================
+     PRIMEIRA TELA
+=========================================== -->
 
 <header class="hero" id="top">
 
@@ -1373,20 +1413,28 @@ footer a {
                 <h2>Muito além da aplicação.</h2>
 
                 <p class="lead">
+
                     Um guia completo de apoio à jornada
                     de emagrecimento com canetas
                     emagrecedoras, reunindo
+
                     <strong>
                         alimentação, hábitos e organização
                     </strong>
+
                     para o dia a dia, junto ao
                     acompanhamento profissional.
+
                 </p>
 
                 <ul class="mini-benefits">
+
                     <li>9 pilares de cuidado</li>
+
                     <li>Planejamento alimentar flexível</li>
+
                     <li>100 receitas</li>
+
                 </ul>
 
                 <div class="hero-offer">
@@ -1394,21 +1442,30 @@ footer a {
                     <a class="btn"
                        data-buy
                        href="https://pay.kiwify.com.br/F6aMpnN">
-                        QUERO CONHECER O MÉTODO ↗
+
+                        QUERO MEU GUIA ↗
+
                     </a>
 
                     <div class="hero-price">
+
                         <small>Oferta de lançamento</small>
+
                         <strong>R$ 29,90</strong>
+
                     </div>
 
                 </div>
 
                 <p class="micro">
+
                     E-book digital em PDF • Pagamento único
+
                 </p>
 
             </div>
+
+            <!-- CAPA OFICIAL EM PNG -->
 
             <div class="bookstage">
 
@@ -1416,29 +1473,24 @@ footer a {
 
                 <div class="book">
 
-                    <div class="book-fallback"
-                         id="coverFallback">
-                        <span>EDIÇÃO PREMIUM</span>
-                        <strong>MÉTODO CANETINHA</strong>
-                        <span>Muito além da aplicação.</span>
-                        <b>100</b>
-                        <span>RECEITAS INCLUSAS</span>
-                    </div>
-
                     <img
                         id="cover"
-                        src="capa.webp"
+                        src="./capa.png"
+                        alt="Capa oficial do Método Canetinha - Edição Premium"
                         width="1055"
                         height="1491"
-                        alt="Capa do Método Canetinha Premium"
-                        onerror="this.hidden=true"
+                        loading="eager"
+                        fetchpriority="high"
                     >
 
                 </div>
 
                 <div class="float-tag">
+
                     <strong>80 páginas</strong>
+
                     <small>Guia completo em PDF</small>
+
                 </div>
 
             </div>
@@ -1449,7 +1501,9 @@ footer a {
 
 </header>
 
-<!-- INDICADORES -->
+<!-- ==========================================
+     INDICADORES
+=========================================== -->
 
 <div class="stats">
 
@@ -1481,7 +1535,9 @@ footer a {
 
 <main>
 
-<!-- BENEFICIOS -->
+<!-- ==========================================
+     BENEFICIOS DO METODO
+=========================================== -->
 
 <section id="beneficios">
 
@@ -1490,20 +1546,28 @@ footer a {
         <div class="section-head reveal">
 
             <div class="kicker">
+
                 O diferencial da edição premium
+
             </div>
 
             <h2>
+
                 Não é só sobre a canetinha.
+
                 <br>
+
                 É sobre toda a jornada.
+
             </h2>
 
             <p>
+
                 Mais do que um livro de receitas,
                 um guia para organizar a rotina
                 de alimentação e autocuidado ao
                 longo do tratamento.
+
             </p>
 
         </div>
@@ -1624,7 +1688,9 @@ footer a {
 
 </section>
 
-<!-- OS NOVE PILARES -->
+<!-- ==========================================
+     OS NOVE PILARES
+=========================================== -->
 
 <section class="method" id="metodo">
 
@@ -1633,27 +1699,38 @@ footer a {
         <div class="method-copy">
 
             <div class="kicker">
+
                 Uma estrutura própria de organização
+
             </div>
 
             <h2>
+
                 9 pilares.
+
                 <br>
+
                 Uma visão completa.
+
             </h2>
 
             <p>
+
                 O Método Canetinha reúne nove dimensões
                 de cuidado em um único guia educativo,
                 para consultar no seu ritmo.
+
                 Sem fórmulas milagrosas, sem substituir
                 seu tratamento.
+
             </p>
 
             <a class="btn"
                data-buy
                href="https://pay.kiwify.com.br/F6aMpnN">
+
                 QUERO MEU GUIA ↗
+
             </a>
 
         </div>
@@ -1711,7 +1788,9 @@ footer a {
 
 </section>
 
-<!-- OFERTA DE LANCAMENTO -->
+<!-- ==========================================
+     OFERTA DE LANCAMENTO
+=========================================== -->
 
 <section class="offer" id="oferta">
 
@@ -1720,27 +1799,38 @@ footer a {
         <div class="offer-copy">
 
             <div class="kicker">
+
                 Seu próximo passo
+
             </div>
 
             <h2>
+
                 Muito mais que um e-book.
+
                 <br>
+
                 <span>Um guia para sua rotina.</span>
+
             </h2>
 
             <p>
+
                 Tenha o Método Canetinha completo
                 no celular e consulte o conteúdo
                 sempre que precisar, no seu ritmo.
+
                 Organização, receitas e conhecimento
                 em um único lugar.
+
             </p>
 
             <p class="micro">
+
                 Material educativo para adultos.
                 Não inclui medicamentos, consultas
                 ou prescrição individualizada.
+
             </p>
 
         </div>
@@ -1748,37 +1838,51 @@ footer a {
         <div class="offer-card">
 
             <div class="launch">
+
                 OFERTA ESPECIAL DE LANÇAMENTO
+
             </div>
 
             <strong>
+
                 MÉTODO CANETINHA • Edição Premium
+
             </strong>
 
             <span class="regular">
+
                 Preço previsto após o lançamento:
                 R$ 75,00
+
             </span>
 
             <div class="amount">
+
                 <small>R$</small> 29,90
+
             </div>
 
             <div class="saving">
+
                 Economia de R$ 45,10 em relação
                 ao preço previsto
+
             </div>
 
             <p>
+
                 Pagamento único pelo guia digital completo.
+
             </p>
 
-            <!-- CRONOMETRO: ATIVADO COM PRAZO REAL -->
+            <!-- CRONOMETRO -->
 
             <div class="timer" id="timer" hidden>
 
                 <strong id="timerLabel">
+
                     A oferta termina em
+
                 </strong>
 
                 <div class="digits">
@@ -1812,22 +1916,32 @@ footer a {
             </div>
 
             <ul class="list">
+
                 <li>E-book premium de 80 páginas</li>
+
                 <li>Método de 9 pilares</li>
+
                 <li>100 receitas práticas</li>
+
                 <li>Planejamento alimentar reutilizável</li>
+
                 <li>Ferramentas de acompanhamento</li>
+
             </ul>
 
             <a class="btn"
                data-buy
                href="https://pay.kiwify.com.br/F6aMpnN">
+
                 QUERO GARANTIR MINHA OFERTA ↗
+
             </a>
 
             <p class="micro" style="text-align:center">
+
                 Produto digital • Pagamento processado
                 pela Kiwify
+
             </p>
 
         </div>
@@ -1836,7 +1950,9 @@ footer a {
 
 </section>
 
-<!-- PERGUNTAS FREQUENTES -->
+<!-- ==========================================
+     PERGUNTAS FREQUENTES
+=========================================== -->
 
 <section id="faq">
 
@@ -1845,7 +1961,9 @@ footer a {
         <div class="section-head reveal">
 
             <div class="kicker">
+
                 Informações importantes
+
             </div>
 
             <h2>Dúvidas frequentes</h2>
@@ -1857,15 +1975,19 @@ footer a {
             <details>
 
                 <summary>
+
                     O que vou receber?
+
                 </summary>
 
                 <p>
+
                     O Método Canetinha — Edição Premium
                     em PDF, com 80 páginas, nove pilares
                     de cuidado, 100 receitas, planejamento
                     alimentar reutilizável e ferramentas
                     de acompanhamento.
+
                 </p>
 
             </details>
@@ -1873,15 +1995,19 @@ footer a {
             <details>
 
                 <summary>
+
                     Existe um prazo para seguir o método?
+
                 </summary>
 
                 <p>
+
                     Não. O guia não tem duração obrigatória.
                     As sugestões podem ser adaptadas e
                     reutilizadas conforme sua rotina e as
                     orientações dos profissionais que
                     acompanham seu tratamento.
+
                 </p>
 
             </details>
@@ -1889,14 +2015,18 @@ footer a {
             <details>
 
                 <summary>
+
                     É apenas um livro de receitas?
+
                 </summary>
 
                 <p>
+
                     Não. O receituário complementa o guia
                     educativo sobre alimentação, hábitos,
                     segurança e organização durante
                     a jornada de emagrecimento.
+
                 </p>
 
             </details>
@@ -1904,15 +2034,20 @@ footer a {
             <details>
 
                 <summary>
+
                     Preciso usar uma canetinha para ler o guia?
+
                 </summary>
 
                 <p>
+
                     O guia foi pensado para adultos em
                     acompanhamento profissional de
                     emagrecimento, especialmente aqueles
                     com medicamentos prescritos.
+
                     Ele não indica o início de tratamento.
+
                 </p>
 
             </details>
@@ -1920,14 +2055,18 @@ footer a {
             <details>
 
                 <summary>
+
                     O método substitui a consulta médica?
+
                 </summary>
 
                 <p>
+
                     Não. O material não prescreve
                     medicamentos, doses ou dieta
                     individualizada e não garante
                     perda de peso.
+
                 </p>
 
             </details>
@@ -1935,14 +2074,18 @@ footer a {
             <details>
 
                 <summary>
+
                     Como recebo o e-book?
+
                 </summary>
 
                 <p>
+
                     Após a aprovação do pagamento,
                     o acesso ao PDF será disponibilizado
                     pela Kiwify, conforme a configuração
                     de entrega do produto.
+
                 </p>
 
             </details>
@@ -1954,13 +2097,19 @@ footer a {
             <strong>Aviso importante:</strong>
 
             Material exclusivamente educativo.
+
             Não substitui consulta, diagnóstico,
             prescrição ou acompanhamento médico e
-            nutricional. Não inicie, ajuste ou interrompa
+            nutricional.
+
+            Não inicie, ajuste ou interrompa
             medicamentos por conta própria.
+
             O método é uma estrutura editorial,
             não um protocolo clínico validado.
+
             Não há garantia de emagrecimento.
+
             A identidade visual não implica vínculo
             com clínica, fabricante ou autoridade de saúde.
 
@@ -1972,7 +2121,9 @@ footer a {
 
 </main>
 
-<!-- RODAPE -->
+<!-- ==========================================
+     RODAPE
+=========================================== -->
 
 <footer>
 
@@ -1981,20 +2132,29 @@ footer a {
         <div class="brand">
 
             <span class="brand-icon">
+
                 <svg aria-hidden="true">
+
                     <use href="#i-leaf"/>
+
                 </svg>
+
             </span>
 
             <span>
+
                 MÉTODO CANETINHA
+
                 <small>EDIÇÃO PREMIUM</small>
+
             </span>
 
         </div>
 
         <p style="margin-top:12px">
+
             © 2026 • Guia educativo digital
+
         </p>
 
         <div id="seller"
@@ -2007,9 +2167,13 @@ footer a {
              style="margin-top:6px">
 
             <a id="terms">Termos de compra</a>
+
             ·
+
             <a id="privacy">Privacidade</a>
+
             ·
+
             <a id="support">Contato</a>
 
         </div>
@@ -2018,22 +2182,30 @@ footer a {
 
 </footer>
 
-<!-- BARRA FLUTUANTE -->
+<!-- ==========================================
+     BARRA FLUTUANTE DE COMPRA
+=========================================== -->
 
 <div class="sticky" id="sticky">
 
     <div class="wrap">
 
         <div>
+
             <small>Oferta de lançamento</small>
+
             <strong>R$ 29,90</strong>
+
             <small>Após lançamento: R$ 75,00 (previsto)</small>
+
         </div>
 
         <a class="btn"
            data-buy
            href="https://pay.kiwify.com.br/F6aMpnN">
+
             QUERO MEU GUIA ↗
+
         </a>
 
     </div>
@@ -2053,9 +2225,11 @@ const CONFIG = {
 
     // Informe uma data real de encerramento.
     // Enquanto estiver vazio, o timer fica oculto.
+
     offerEndsAt: "",
 
-    // Preencha os dados comerciais reais.
+    // Dados comerciais reais do fornecedor.
+
     sellerName: "",
     sellerTaxId: "",
     sellerAddress: "",
@@ -2079,7 +2253,9 @@ const https = value =>
 // ==========================================
 
 $$("[data-buy]").forEach(button => {
+
     button.href = CONFIG.checkoutUrl;
+
 });
 
 // ==========================================
@@ -2087,26 +2263,41 @@ $$("[data-buy]").forEach(button => {
 // ==========================================
 
 const ready = Boolean(
+
     https(CONFIG.checkoutUrl) &&
+
     CONFIG.sellerName &&
+
     CONFIG.sellerTaxId &&
+
     CONFIG.sellerAddress &&
+
     CONFIG.supportEmail &&
+
     https(CONFIG.termsUrl) &&
+
     https(CONFIG.privacyUrl)
+
 );
 
 if (ready) {
 
     $("#preview").hidden = true;
+
     $("#seller").hidden = false;
 
     $("#seller").textContent =
+
         "Fornecedor: " +
+
         CONFIG.sellerName +
+
         " · " +
+
         CONFIG.sellerTaxId +
+
         " · " +
+
         CONFIG.sellerAddress;
 
     $("#links").hidden = false;
@@ -2119,6 +2310,33 @@ if (ready) {
 
     $("#support").href =
         "mailto:" + CONFIG.supportEmail;
+
+}
+
+// ==========================================
+// VERIFICACAO DA CAPA OFICIAL
+// ==========================================
+
+const cover = $("#cover");
+
+function coverError() {
+
+    console.error(
+        "Imagem capa.png não encontrada. " +
+        "Verifique se o arquivo foi enviado ao GitHub."
+    );
+
+    cover.alt =
+        "Capa oficial indisponível.";
+
+}
+
+cover.addEventListener("error", coverError);
+
+if (cover.complete && cover.naturalWidth === 0) {
+
+    coverError();
+
 }
 
 // ==========================================
@@ -2128,7 +2346,9 @@ if (ready) {
 let expired = false;
 
 const end = CONFIG.offerEndsAt
+
     ? Date.parse(CONFIG.offerEndsAt)
+
     : NaN;
 
 if (Number.isFinite(end)) {
@@ -2136,17 +2356,25 @@ if (Number.isFinite(end)) {
     $("#timer").hidden = false;
 
     $("#deadline").textContent =
+
         new Intl.DateTimeFormat("pt-BR", {
+
             dateStyle: "short",
+
             timeStyle: "short",
+
             timeZone: "America/Sao_Paulo"
+
         }).format(end) + " (Brasília)";
 
     function updateTimer() {
 
         const remaining = Math.max(
+
             0,
+
             Math.ceil((end - Date.now()) / 1000)
+
         );
 
         const days =
@@ -2191,14 +2419,19 @@ if (Number.isFinite(end)) {
 
                 button.textContent =
                     "Oferta encerrada";
+
             });
 
             $("#sticky").classList.remove("visible");
+
         }
+
     }
 
     updateTimer();
+
     setInterval(updateTimer, 1000);
+
 }
 
 $$("[data-buy]").forEach(button => {
@@ -2206,9 +2439,13 @@ $$("[data-buy]").forEach(button => {
     button.addEventListener("click", event => {
 
         if (expired) {
+
             event.preventDefault();
+
         }
+
     });
+
 });
 
 // ==========================================
@@ -2216,15 +2453,21 @@ $$("[data-buy]").forEach(button => {
 // ==========================================
 
 if (
+
     "IntersectionObserver" in window &&
+
     !matchMedia(
+
         "(prefers-reduced-motion: reduce)"
+
     ).matches
+
 ) {
 
     document.body.classList.add("motion");
 
     const observer = new IntersectionObserver(
+
         entries => {
 
             entries.forEach(entry => {
@@ -2234,58 +2477,91 @@ if (
                     entry.target.classList.add("in");
 
                     observer.unobserve(entry.target);
+
                 }
 
             });
 
         },
+
         {
+
             threshold: .06
+
         }
+
     );
 
     $$(".reveal").forEach(element => {
+
         observer.observe(element);
+
     });
+
 }
 
 // ==========================================
-// BARRA FLUTUANTE E PROGRESSO
+// BARRA FLUTUANTE E PROGRESSO DA PAGINA
 // ==========================================
 
 function scrollUpdate() {
 
     const totalHeight =
+
         document.documentElement.scrollHeight -
+
         window.innerHeight;
 
     const percentage = totalHeight > 0
+
         ? 100 * window.scrollY / totalHeight
+
         : 0;
 
     $("#progress").style.width =
-        Math.min(100, Math.max(0, percentage)) + "%";
+
+        Math.min(
+
+            100,
+
+            Math.max(0, percentage)
+
+        ) + "%";
 
     const offerTop =
+
         $("#oferta").getBoundingClientRect().top;
 
     $("#sticky").classList.toggle(
+
         "visible",
+
         window.scrollY > 430 &&
+
         offerTop > window.innerHeight * .4 &&
+
         !expired
+
     );
+
 }
 
 window.addEventListener(
+
     "scroll",
+
     scrollUpdate,
+
     { passive: true }
+
 );
 
 window.addEventListener(
+
     "resize",
+
     scrollUpdate
+
 );
 
 scrollUpdate();
@@ -2293,4 +2569,5 @@ scrollUpdate();
 </script>
 
 </body>
+
 </html>
